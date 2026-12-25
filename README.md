@@ -25,6 +25,7 @@ Train a bot on your website and docs, then embed it with a script tag.
 - [Chatling](https://chatling.ai) - No-code AI chatbot builder for websites.
 - [CustomGPT](https://customgpt.ai) - AI assistants built on your business content.
 - [DocsBot](https://docsbot.ai) - AI chatbots trained on documentation and help centers.
+- [ExoChat](https://exo-chat.com/ai-chatbot-for-customer-service/?utm_source=github-websitechatbots&utm_medium=github&utm_campaign=exochat) - AI customer service agent for website chat and support email, with handoff to a person.
 - [SiteGPT](https://sitegpt.ai) - AI chatbot trained on your website content.
 - [Wonderchat](https://wonderchat.io) - AI chatbot builder for websites and help desks.
 
