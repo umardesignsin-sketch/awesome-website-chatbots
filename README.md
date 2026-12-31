@@ -36,6 +36,7 @@ Full support platforms where an AI agent sits next to human live chat and ticket
 - [Freshchat](https://www.freshworks.com/live-chat-software/) - Freshworks' messaging and live chat with AI bots.
 - [Intercom Fin](https://www.intercom.com/fin) - Intercom's AI agent for customer service.
 - [LiveChat](https://www.livechat.com) - Live chat software with AI assistance.
+- [QuatroChat](https://quatrochat.com) - AI chatbot and live chat with a shared team inbox.
 - [Tawk.to](https://www.tawk.to) - Free live chat widget with paid add-ons.
 - [Tidio](https://www.tidio.com) - Live chat and AI chatbot for ecommerce and small businesses.
 - [Zendesk](https://www.zendesk.com) - Helpdesk suite with AI agents and messaging.
